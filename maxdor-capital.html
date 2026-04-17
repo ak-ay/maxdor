@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maxdor Capital | Top Financial Services & Accounting for Startups in India</title>
+<meta name="description" content="Maxdor Capital, headquartered in Kochi, Kerala, provides top-tier financial services, GST filing, accounting, and startup registration for high-velocity businesses across India.">
+<meta name="keywords" content="financial services India, GST filing experts, startup registration Kerala, top accounting firm India, ecommerce tax reconciliation, Maxdor Capital">
+<link rel="canonical" href="https://www.maxdorcapital.com/">
+<link rel="icon" type="image/png" href="ASSETS/icon.png">
+<link rel="shortcut icon" href="ASSETS/icon.png">
+<link rel="apple-touch-icon" href="ASSETS/icon.png">
+
+<!-- OpenGraph / Social Meta Tags -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.maxdorcapital.com/">
+<meta property="og:title" content="Maxdor Capital | Top Financial Services for Startups">
+<meta property="og:description" content="End-to-end accounting & compliance natively designed for internet businesses. Headquartered in Kochi, scaling startups across India.">
+<meta property="og:image" content="https://www.maxdorcapital.com/og-image.jpg">
+
+<!-- Twitter Cards -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://www.maxdorcapital.com/">
+<meta property="twitter:title" content="Maxdor Capital | Top Financial Services">
+<meta property="twitter:description" content="End-to-end accounting & GST compliance for modern startups.">
+<meta property="twitter:image" content="https://www.maxdorcapital.com/og-image.jpg">
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FinancialService",
+      "@id": "https://www.maxdorcapital.com/#organization",
+      "name": "Maxdor Capital",
+      "legalName": "Maxdor Capital Services",
+      "url": "https://www.maxdorcapital.com/",
+      "logo": "https://www.maxdorcapital.com/ASSETS/MAXDOR%20CAPITAL.png",
+      "description": "Premium end-to-end financial, accounting, and GST compliance firm tailored for startups and digital businesses across India.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kochi",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "areaServed": "IN",
+      "sameAs": [
+        "https://www.linkedin.com/company/maxdorcapital",
+        "https://twitter.com/maxdorcapital"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "category": "Financial Consulting & Accounting"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do startups choose Maxdor Capital over traditional CA firms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Traditional CA firms are often fragment and slow. Maxdor Capital provides a digital-native, unified architecture covering GST, Payroll, and Accounting with same-day filing workflows and specialized e-commerce reconciliation systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Maxdor Capital handle multi-state GST for E-commerce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our Seller Compliance Suite is specifically engineered for Shopify, Amazon, and Flipkart sellers tracking inter-state SGST/IGST and complex input tax credit optimizations."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Three.js & Libraries (Synchronous Load to Guarantee Animation Context) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+<style>
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-surface: #F8F9FA;
+  --bg-card: #FFFFFF;
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --dhan-green: #00B386;
+  --dhan-green-hover: #009970;
+  --dhan-green-light: rgba(0, 179, 134, 0.08);
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --border-highlight: rgba(0, 179, 134, 0.3);
+  --text-main: #111111;
+  --text-muted: #5A5A66;
+  --text-light: #888899;
+  --shadow-soft: 0 12px 40px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 20px 50px rgba(0, 179, 134, 0.1);
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --ease-elastic: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: auto; overflow-x: hidden; }
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--dhan-green); color: #FFF; }
+
+/* Loader */
+#loader {
+  position: fixed; inset: 0; z-index: 10000;
+  background: var(--bg-primary);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  transition: opacity 1.2s var(--ease-smooth), visibility 1.2s;
+}
+#loader.done { opacity: 0; visibility: hidden; }
+.loader-track { width: 150px; height: 2px; background: var(--border-subtle); position: relative; overflow: hidden; margin-bottom: 2rem; border-radius: 2px; }
+.loader-bar { position: absolute; top: 0; left: 0; height: 100%; width: 40%; background: var(--dhan-green); animation: loading 1.5s var(--ease-smooth) infinite; border-radius: 2px; }
+@keyframes loading {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(250%); }
+}
+.loader-text {
+  font-family: var(--font-display); font-size: 0.9rem; font-weight: 600;
+  letter-spacing: 6px; text-transform: uppercase; color: var(--text-muted);
+}
+
+/* Navbar */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 1.5rem clamp(2rem, 5vw, 6rem);
+  transition: all 0.5s var(--ease-smooth);
+}
+nav.scrolled {
+  padding: 1rem clamp(2rem, 5vw, 6rem);
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+.nav-inner { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; }
+.logo { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+.logo img {
+  display: block;
+  width: auto;
+  height: 48px;
+  max-width: min(260px, 42vw);
+}
+.nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+.nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; font-weight: 600; transition: color 0.3s; }
+.nav-links a:hover { color: var(--dhan-green); }
+.btn-nav-cta {
+  background: var(--dhan-green-light);
+  border: 1px solid transparent;
+  color: var(--dhan-green) !important;
+  padding: 0.7rem 1.6rem; border-radius: 100px; font-weight: 600; font-size: 0.95rem;
+  transition: all 0.4s var(--ease-smooth) !important;
+}
+.btn-nav-cta:hover { background: var(--dhan-green); color: #FFF !important; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0, 179, 134, 0.2); }
+
+/* Mobile Menu Toggle & Overlay */
+.menu-toggle { display: none; background: transparent; border: none; cursor: pointer; z-index: 1001; }
+.menu-toggle svg { width: 32px; height: 32px; color: var(--text-main); }
+.mobile-nav { position: fixed; inset: 0; background: var(--glass-bg); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px); z-index: 999; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: all 0.4s var(--ease-smooth); }
+.mobile-nav.active { opacity: 1; visibility: visible; }
+.mobile-nav ul { list-style: none; text-align: center; display: flex; flex-direction: column; gap: 2rem; }
+.mobile-nav a { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--text-main); text-decoration: none; transition: color 0.3s; }
+.mobile-nav a:hover { color: var(--dhan-green); }
+
+/* Modals */
+.legal-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); z-index: 10000; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: all 0.3s; padding: 2rem; }
+.legal-modal.active { opacity: 1; visibility: visible; }
+.modal-box { background: var(--bg-primary); padding: 3rem; border-radius: 20px; max-width: 600px; width: 100%; max-height: 80vh; overflow-y: auto; position: relative; transform: translateY(20px); transition: all 0.4s var(--ease-smooth); box-shadow: var(--shadow-hover); }
+.legal-modal.active .modal-box { transform: translateY(0); }
+.modal-close { position: absolute; top: 1.5rem; right: 1.5rem; border: none; background: var(--bg-surface); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--text-main); font-weight: bold; transition: background 0.3s; }
+.modal-close:hover { background: #E8E8E8; }
+.modal-box h2 { font-family: var(--font-display); font-size: 2rem; color: var(--text-main); margin-bottom: 1.5rem; }
+.modal-box p { color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem; font-size: 0.95rem; }
+
+/* Hero Section */
+.hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding-top: 80px; background: linear-gradient(180deg, #FAFAFC 0%, var(--bg-primary) 100%); }
+#hero-canvas { position: absolute; bottom: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: auto; }
+.hero-fade { position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--bg-primary), transparent); z-index: 1; pointer-events: none; }
+.hero-content { position: relative; z-index: 10; width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 clamp(2rem, 5vw, 6rem); }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--bg-primary); border: 1px solid var(--border-subtle);
+  padding: 8px 16px; border-radius: 100px; font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 1px; text-transform: uppercase; margin-bottom: 2.5rem; color: var(--text-muted);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+.hero-badge .dot { width: 8px; height: 8px; background: var(--dhan-green); border-radius: 50%; box-shadow: 0 0 10px rgba(0, 179, 134, 0.4); }
+.hero h1 {
+  font-family: var(--font-display); font-size: clamp(3.5rem, 8vw, 8rem);
+  font-weight: 700; line-height: 0.95; letter-spacing: -0.04em; margin-bottom: 2rem; color: var(--text-main);
+}
+.hero h1 .gradient-text {
+  background: linear-gradient(135deg, var(--text-main) 0%, #444444 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero h1 .italic-text { font-style: italic; font-weight: 600; color: var(--dhan-green); }
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.25rem); color: var(--text-muted);
+  max-width: 580px; line-height: 1.6; margin-bottom: 3.5rem; font-weight: 500;
+}
+.hero-buttons { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  background: var(--dhan-green); color: #FFFFFF;
+  font-family: var(--font-body); font-weight: 600; font-size: 1rem;
+  padding: 18px 40px; border-radius: 100px; text-decoration: none;
+  transition: all 0.4s var(--ease-smooth); border: 1px solid transparent; cursor: pointer;
+  box-shadow: 0 8px 25px rgba(0, 179, 134, 0.25);
+}
+.btn-primary:hover {
+  transform: translateY(-3px); background: var(--dhan-green-hover); box-shadow: 0 12px 35px rgba(0, 179, 134, 0.35);
+}
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  background: var(--bg-primary); color: var(--text-main); border: 1px solid var(--border-subtle);
+  font-family: var(--font-body); font-weight: 600; font-size: 1rem;
+  padding: 18px 40px; border-radius: 100px; text-decoration: none;
+  box-shadow: var(--shadow-soft); transition: all 0.4s var(--ease-smooth);
+}
+.btn-secondary:hover { background: var(--bg-surface); transform: translateY(-3px); border-color: rgba(0,0,0,0.1); }
+
+/* Common Sections */
+.section { padding: clamp(100px, 12vw, 160px) clamp(2rem, 5vw, 6rem); max-width: 1400px; margin: 0 auto; position: relative; z-index: 10; }
+.section-header { margin-bottom: 5rem; max-width: 700px; }
+.section-kicker {
+  font-family: var(--font-body); font-size: 0.85rem; font-weight: 700;
+  color: var(--dhan-green); letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1.5rem; display: block;
+}
+.section-title {
+  font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700; line-height: 1.05; letter-spacing: -1.5px; color: var(--text-main);
+}
+.section-title i { font-style: italic; color: var(--dhan-green); font-weight: 600; }
+.section-desc { font-size: 1.15rem; color: var(--text-muted); margin-top: 1.5rem; line-height: 1.7; font-weight: 500; }
+
+/* Bento Box Services */
+.bg-surface-area { background: var(--bg-surface); padding: clamp(100px, 12vw, 160px) 0; }
+.bento-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem; max-width: 1400px; margin: 0 auto; padding: 0 clamp(2rem, 5vw, 6rem);
+}
+.bento-card {
+  position: relative;
+  background: var(--bg-card); border: 1px solid var(--border-subtle);
+  border-radius: 24px; padding: 2.5rem 2.5rem 3rem; display: flex; flex-direction: column;
+  transform-style: preserve-3d; transition: all 0.5s var(--ease-smooth); 
+  box-shadow: var(--shadow-soft);
+}
+.bento-card:hover { border-color: var(--border-highlight); transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+.bento-card .icon-box {
+  width: 48px; height: 48px; border: 1px solid var(--dhan-green-light); border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+  margin-bottom: 2rem; background: var(--dhan-green-light); transform: translateZ(20px);
+  color: var(--dhan-green); font-family: var(--font-display); font-weight: 800;
+}
+.bento-card h3 {
+  font-family: var(--font-display); font-size: 1.5rem; font-weight: 700;
+  margin-bottom: 1rem; color: var(--text-main); transform: translateZ(10px);
+}
+.bento-card p {
+  color: var(--text-muted); line-height: 1.6; font-size: 0.95rem; margin-bottom: 2rem;
+  flex-grow: 1; font-weight: 500; transform: translateZ(5px);
+}
+.bento-tags { display: flex; flex-wrap: wrap; gap: 8px; transform: translateZ(15px); }
+.bento-tag {
+  font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 100px;
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-muted);
+}
+.bento-card:hover .bento-tag { background: var(--dhan-green-light); color: var(--dhan-green); border-color: transparent; }
+
+/* Packages 3D Cards */
+.pack-container { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 4rem; }
+.pack-card {
+  position: relative; background: var(--bg-card); border: 1px solid var(--border-subtle);
+  border-radius: 24px; padding: 4.5rem; transform-style: preserve-3d;
+  transition: all 0.4s var(--ease-smooth); box-shadow: var(--shadow-soft);
+}
+.pack-card:hover { border-color: var(--border-highlight); box-shadow: var(--shadow-hover); transform: translateY(-5px); }
+.pack-content { position: relative; z-index: 10; transform: translateZ(30px); }
+.pack-label {
+  display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; padding: 8px 16px; color: var(--dhan-green); margin-bottom: 2.5rem;
+  background: var(--dhan-green-light); border-radius: 100px;
+}
+.pack-card h3 { font-family: var(--font-display); font-size: 2.8rem; font-weight: 700; margin-bottom: 1.5rem; letter-spacing: -1px; color: var(--text-main); }
+.pack-card h3 i { font-style: italic; color: var(--dhan-green); }
+.pack-card p { color: var(--text-muted); font-size: 1.1rem; line-height: 1.7; margin-bottom: 2.5rem; font-weight: 500; }
+.pack-features { list-style: none; display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin-bottom: 3.5rem; border-top: 1px solid var(--border-subtle); padding-top: 2.5rem; }
+.pack-features li { display: flex; align-items: flex-start; gap: 16px; color: var(--text-main); font-size: 1rem; font-weight: 500; }
+.pack-features li::before { content: '→'; color: var(--dhan-green); font-weight: 800; font-size: 1.1rem; }
+
+/* Process List */
+.process-section { border-top: 1px solid var(--border-subtle); background: var(--bg-surface); padding-bottom: clamp(60px, 10vw, 100px); }
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 4rem; position: relative; }
+.process-line {
+  position: absolute; top: 30px; left: 12.5%; right: 12.5%; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--dhan-green), transparent);
+  opacity: 0.2; z-index: 0;
+}
+.step-card {
+  position: relative; z-index: 1; text-align: center;
+  background: var(--bg-card); border: 1px solid var(--border-subtle);
+  padding: 3rem 2rem; border-radius: 24px; box-shadow: var(--shadow-soft);
+  transition: all 0.3s;
+}
+.step-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--border-highlight); }
+.step-num {
+  width: 60px; height: 60px; border-radius: 50%; background: var(--bg-primary);
+  border: 4px solid var(--dhan-green); margin: -60px auto 2rem;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--dhan-green);
+  box-shadow: 0 8px 20px rgba(0, 179, 134, 0.2);
+}
+.step-card h4 { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 1rem; font-weight: 700; color: var(--text-main); }
+.step-card p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; font-weight: 500; }
+
+/* About Us Block */
+.about-section { background: var(--bg-surface); padding-top: clamp(80px, 12vw, 140px); border-top: 1px solid var(--border-subtle); }
+.about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 5rem; align-items: center; max-width: 1400px; margin: 0 auto; }
+.about-copy h2 { font-family: var(--font-display); font-size: clamp(2rem, 4.5vw, 3.8rem); font-weight: 700; color: var(--text-main); margin-bottom: 2rem; line-height: 1.1; letter-spacing: -1px; }
+.about-copy p { font-size: 1.15rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 1.5rem; font-weight: 500; }
+.about-copy p strong { color: var(--text-main); font-weight: 700; }
+.about-stats { display: flex; flex-direction: column; gap: 1.5rem; }
+.stat-card { background: var(--bg-card); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-soft); display: flex; align-items: center; gap: 1.5rem; transition: all 0.4s var(--ease-smooth); }
+.stat-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--border-highlight); }
+.stat-num { font-family: var(--font-display); font-size: 3.5rem; font-weight: 800; color: var(--dhan-green); line-height: 1; letter-spacing: -2px; }
+.stat-text { font-size: 1.05rem; color: var(--text-main); font-weight: 700; line-height: 1.4; }
+.stat-text span { display: block; font-size: 0.9rem; color: var(--text-muted); font-weight: 500; margin-top: 4px; letter-spacing: 0; }
+@media (max-width: 1024px) { .about-grid { grid-template-columns: 1fr; gap: 4rem; } }
+
+/* Why Us Block */
+.why-section { padding-bottom: clamp(60px, 10vw, 100px); }
+.why-list { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 4rem; }
+.why-item { display: flex; gap: 1.5rem; align-items: flex-start; }
+.why-icon { color: var(--dhan-green); padding: 1rem; background: var(--bg-surface); border-radius: 16px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: center; }
+.why-text h4 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; }
+.why-text p { color: var(--text-muted); font-size: 1rem; line-height: 1.6; font-weight: 500; }
+
+/* CTA Area */
+.cta-section { text-align: center; background: var(--bg-surface); padding: clamp(80px, 12vw, 140px) 2rem; }
+.cta-inner { max-width: 800px; margin: 0 auto; }
+.cta-inner h2 { font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 700; color: var(--text-main); margin-bottom: 1.5rem; }
+.cta-inner h2 i { font-style: italic; color: var(--dhan-green); }
+.cta-inner p { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 2.5rem; line-height: 1.7; font-weight: 500; }
+
+/* FAQ Block for SEO */
+.faq-section { background: var(--bg-primary); padding-top: clamp(60px, 10vw, 100px); padding-bottom: clamp(60px, 10vw, 100px); }
+.faq-grid { max-width: 900px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--border-subtle); }
+.faq-summary { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; color: var(--text-main); padding: 1.5rem 0; cursor: pointer; list-style: none; position: relative; padding-right: 2rem; }
+.faq-summary::-webkit-details-marker { display: none; }
+.faq-summary::after { content: '+'; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.5rem; color: var(--dhan-green); transition: transform 0.3s ease; }
+details[open] .faq-summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-content { padding-bottom: 1.5rem; color: var(--text-muted); line-height: 1.6; font-size: 1.05rem; }
+
+/* Footer */
+footer { border-top: 1px solid var(--border-subtle); padding: 6rem clamp(2rem, 5vw, 6rem) 2rem; background: var(--bg-primary); position: relative; z-index: 10; }
+.ft-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; max-width: 1400px; margin: 0 auto; margin-bottom: 5rem; }
+.ft-brand { display: inline-flex; align-items: center; margin-bottom: 1.5rem; text-decoration: none; }
+.ft-brand img {
+  display: block;
+  width: auto;
+  height: 64px;
+  max-width: min(280px, 100%);
+}
+.ft-brand p { font-family: var(--font-body); font-size: 1rem; font-weight: 500; color: var(--text-muted); max-width: 320px; line-height: 1.7; }
+.ft-title { font-family: var(--font-body); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 2rem; color: var(--text-main); }
+.ft-links { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
+.ft-links a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: color 0.3s; }
+.ft-links a:hover { color: var(--dhan-green); }
+.ft-bottom { max-width: 1400px; margin: 0 auto; border-top: 1px solid var(--border-subtle); padding-top: 2.5rem; display: flex; justify-content: space-between; color: var(--text-light); font-size: 0.9rem; font-weight: 500; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .pack-container { grid-template-columns: 1fr; }
+  .why-list { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); gap: 4rem 2rem; margin-top: 5rem; }
+  .process-line { display: none; }
+}
+@media (max-width: 768px) {
+  .nav-links, .btn-nav-cta { display: none; }
+  .menu-toggle { display: block; }
+  .logo img { height: 40px; }
+  .hero { text-align: left; }
+  .hero h1 { font-size: clamp(3rem, 12vw, 4rem); letter-spacing: -1px; }
+  .ft-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .ft-brand img { height: 56px; }
+  .pack-card { padding: 3rem 2rem; }
+  .bento-card { padding: 2rem; }
+  .process-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .ft-grid { grid-template-columns: 1fr; }
+  .hero-buttons { flex-direction: column; width: 100%; }
+  .btn-primary, .btn-secondary { width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-track"><div class="loader-bar"></div></div>
+  <div class="loader-text">Maxdor Capital</div>
+</div>
+
+<!-- Header -->
+<header>
+<nav id="navbar" aria-label="Main Navigation">
+  <div class="nav-inner">
+    <a href="#" class="logo" aria-label="Maxdor Capital Home">
+      <img src="ASSETS/MAXDOR%20CAPITAL.png" alt="Maxdor Capital">
+    </a>
+    
+    <!-- Desktop Nav -->
+    <ul class="nav-links">
+      <li><a href="#services" aria-label="Our Financial Services">Services</a></li>
+      <li><a href="#solutions" aria-label="Industry Solutions">Solutions</a></li>
+      <li><a href="#process" aria-label="Our Process">Process</a></li>
+      <li><a href="#why" aria-label="Why Choose Maxdor">Why Us</a></li>
+    </ul>
+    <a href="#contact" class="btn-nav-cta" aria-label="Get Started with Maxdor">Get Started</a>
+
+    <!-- Mobile Hamburger Toggle -->
+    <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle Mobile Menu">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</nav>
+
+<!-- Fullscreen Mobile Overlay Navigation -->
+<div class="mobile-nav" id="mobile-nav">
+  <ul>
+    <li><a href="#services" class="mob-link">Services</a></li>
+    <li><a href="#solutions" class="mob-link">Solutions</a></li>
+    <li><a href="#process" class="mob-link">Process</a></li>
+    <li><a href="#why" class="mob-link">Why Us</a></li>
+    <li><a href="#contact" class="mob-link" style="color: var(--dhan-green);">Get Started</a></li>
+  </ul>
+</div>
+</header>
+
+<main id="main-content">
+
+<!-- Hero -->
+<section class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-fade"></div>
+  <div class="hero-content">
+    <div class="hero-badge g-reveal"><div class="dot"></div> Complete Financial Partner</div>
+    <h1 class="g-reveal">
+      <span class="gradient-text">Your</span> <span class="italic-text">Gateway</span><br>
+      <span class="gradient-text">for Finances</span>
+    </h1>
+    <p class="g-reveal">From GST filing to financial planning — we handle the numbers so you can focus on building. India's most complete finance solution for startups & growing companies.</p>
+    <div class="hero-buttons g-reveal">
+      <a href="#contact" class="btn-primary">Book Free Consultation <span>→</span></a>
+      <a href="#services" class="btn-secondary">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services Bento -->
+<div class="bg-surface-area" id="services">
+  <div class="section-header g-scroll" style="max-width: 1400px; margin: 0 auto 4rem; padding: 0 clamp(2rem, 5vw, 6rem);">
+    <span class="section-kicker">What We Do</span>
+    <h2 class="section-title" style="max-width: 800px;">Every financial service,<br><i>under one roof</i></h2>
+    <p class="section-desc" style="max-width: 800px;">No more juggling multiple CAs, accountants, and compliance agencies. One team handles everything.</p>
+  </div>
+  
+  <div class="bento-grid">
+    <!-- 01 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">01</div>
+      <h3>GST & Taxation</h3>
+      <p>End-to-end GST registration, monthly/quarterly/annual return filing, amendments & corrections, audit support. Income tax filing for individuals & businesses, TDS filing, and strategic tax planning.</p>
+      <div class="bento-tags"><span class="bento-tag">GST Registration</span><span class="bento-tag">Return Filing</span><span class="bento-tag">ITR Filing</span><span class="bento-tag">TDS Compliance</span></div>
+    </div>
+    <!-- 02 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">02</div>
+      <h3>Accounting & Bookkeeping</h3>
+      <p>Daily accounting & ledger maintenance, P&L statement preparation, balance sheet preparation, cash flow management, bank reconciliation, and expense tracking & cost control.</p>
+      <div class="bento-tags"><span class="bento-tag">P&L Statements</span><span class="bento-tag">Balance Sheet</span><span class="bento-tag">Bank Reconciliation</span></div>
+    </div>
+    <!-- 03 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">03</div>
+      <h3>Business Registration</h3>
+      <p>Company incorporation — Pvt Ltd, LLP, Proprietorship. Startup India recognition, MSME/Udyam registration, PAN & TAN application, ROC compliance & annual filings.</p>
+      <div class="bento-tags"><span class="bento-tag">Pvt Ltd</span><span class="bento-tag">LLP</span><span class="bento-tag">Startup India</span><span class="bento-tag">ROC Compliance</span></div>
+    </div>
+    <!-- 04 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">04</div>
+      <h3>Payroll & HR Compliance</h3>
+      <p>Complete salary processing & payslip generation, PF & ESI registration & filing, employee TDS handling, and comprehensive HR documentation support.</p>
+      <div class="bento-tags"><span class="bento-tag">Salary Processing</span><span class="bento-tag">Payslips</span><span class="bento-tag">PF & ESI</span></div>
+    </div>
+    <!-- 05 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">05</div>
+      <h3>Financial Consulting</h3>
+      <p>Business financial planning, budgeting & forecasting, profit improvement strategies, cost optimization advisory, and periodic financial health checkups.</p>
+      <div class="bento-tags"><span class="bento-tag">Budgeting</span><span class="bento-tag">Forecasting</span><span class="bento-tag">Profit Strategy</span></div>
+    </div>
+    <!-- 06 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">06</div>
+      <h3>Investment & Wealth</h3>
+      <p>Mutual fund advisory & SIP planning, portfolio structuring support, retirement planning, and life/health insurance advisory for founders and teams.</p>
+      <div class="bento-tags"><span class="bento-tag">SIP Planning</span><span class="bento-tag">Portfolio</span><span class="bento-tag">Insurance Advisory</span></div>
+    </div>
+    <!-- 07 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">07</div>
+      <h3>Business Support</h3>
+      <p>Invoice & billing setup, financial reporting for business owners, vendor payment management, working capital planning, and monthly MIS performance reports.</p>
+      <div class="bento-tags"><span class="bento-tag">Invoicing</span><span class="bento-tag">MIS Reports</span><span class="bento-tag">Working Capital</span></div>
+    </div>
+    <!-- 08 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">08</div>
+      <h3>Compliance & Legal</h3>
+      <p>Financial documentation for agreements, audit coordination with practicing CAs, and complete business legal compliance tracking.</p>
+      <div class="bento-tags"><span class="bento-tag">Audit Coordination</span><span class="bento-tag">Legal Documentation</span></div>
+    </div>
+    <!-- 09 -->
+    <div class="bento-card tilt-card" data-tilt data-tilt-max="3" data-tilt-speed="600" data-tilt-perspective="1000">
+      <div class="icon-box">09</div>
+      <h3>Digital Finance Setup</h3>
+      <p>Accounting software setup (Tally, Zoho), digital payment system configuration, expense automation systems, and custom financial dashboard setup.</p>
+      <div class="bento-tags"><span class="bento-tag">Tally</span><span class="bento-tag">Zoho</span><span class="bento-tag">Automation Dashboards</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Solutions -->
+<section class="section" id="solutions">
+  <div class="section-header g-scroll" style="max-width: 800px;">
+    <span class="section-kicker">Tailored Solutions</span>
+    <h2 class="section-title">Built for the businesses<br><i>that need it most</i></h2>
+    <p class="section-desc">Purpose-built packages for startups and e-commerce sellers — where compliance pain is the highest.</p>
+  </div>
+
+  <div class="pack-container">
+    <div class="pack-card tilt-card" data-tilt data-tilt-max="2" data-tilt-speed="800" data-tilt-perspective="1500">
+      <div class="pack-content">
+        <div class="pack-label">Launch-Ready Compliance Pack</div>
+        <h3>Startup<br><i>Essentials</i></h3>
+        <p>Everything a new startup needs to go from idea to fully compliant business — in one flat-fee package. Zero surprises.</p>
+        <ul class="pack-features">
+          <li>Company Registration (Pvt Ltd / LLP / OPC)</li>
+          <li>GST Registration + first 3 months filing</li>
+          <li>MSME / Udyam Registration</li>
+          <li>Startup India Recognition application</li>
+          <li>PAN & TAN procurement</li>
+          <li>Bookkeeping setup (Tally / Zoho)</li>
+          <li>Payroll setup for up to 10 employees</li>
+          <li>Monthly compliance calendar & reminders</li>
+          <li>Dedicated account manager</li>
+          <li>Free financial health checkup</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="margin-top: 1rem;">Get Startup Pack</a>
+      </div>
+    </div>
+
+    <div class="pack-card tilt-card" data-tilt data-tilt-max="2" data-tilt-speed="800" data-tilt-perspective="1500">
+      <div class="pack-content">
+        <div class="pack-label">Dedicated Compliance Suite</div>
+        <h3>E-Commerce<br><i>Sellers</i></h3>
+        <p>Built for Shopify, Amazon, Flipkart & Meesho sellers drowning in multi-state GST, TCS mismatches, and reconciliation nightmares.</p>
+        <ul class="pack-features">
+          <li>Multi-state GST registration & filing</li>
+          <li>Marketplace TCS reconciliation</li>
+          <li>Interstate supply compliance (IGST/CGST/SGST)</li>
+          <li>E-way bill generation & management</li>
+          <li>Reverse charge mechanism handling</li>
+          <li>Marketplace commission reconciliation</li>
+          <li>Monthly P&L per sales channel</li>
+          <li>Input Tax Credit optimization</li>
+          <li>Annual GST audit support</li>
+          <li>Shopify / WooCommerce integration</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="margin-top: 1rem;">Get Seller Suite</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="section process-section" id="process">
+  <div class="section-header g-scroll" style="text-align: center; margin: 0 auto 2rem;">
+    <span class="section-kicker">Process</span>
+    <h2 class="section-title">Getting started is <i>effortless</i></h2>
+    <p class="section-desc" style="margin: 1.5rem auto 0; text-align: center;">From first call to full compliance — four simple steps.</p>
+  </div>
+  
+  <div class="process-grid g-scroll">
+    <div class="process-line"></div>
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <h4>Free Consultation</h4>
+      <p>We assess your business needs — completely free.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <h4>Custom Plan</h4>
+      <p>Tailored service plan with transparent pricing.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <h4>Onboarding</h4>
+      <p>We set up your accounting & compliance systems.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">4</div>
+      <h4>Ongoing Support</h4>
+      <p>Monthly filings, reports — managed on WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- About Us -->
+<section class="section about-section" id="about">
+  <div class="about-grid">
+    <div class="about-copy g-scroll">
+      <span class="section-kicker">About Maxdor Capital</span>
+      <h2>Architecting the Financial Future of India's Startups.</h2>
+      <p>As one of the leading <strong>financial services for startups in India</strong>, Maxdor Capital provides end-to-end accounting and GST compliance designed specifically for high-velocity internet businesses. We understand that traditional CA firms are simply too fragmented for modern commerce.</p>
+      <p>Whether you need dedicated <strong>startup registration experts</strong> to legally structure your new Pvt Ltd, or complex <strong>e-commerce tax reconciliation</strong> across multiple marketplaces, our digital-native framework ensures you remain 100% compliant and audit-ready.</p>
+      <a href="#contact" class="btn-secondary" style="margin-top: 2rem;">Speak with an Expert</a>
+    </div>
+    <div class="about-stats g-scroll">
+      <div class="stat-card tilt-card" data-tilt data-tilt-max="2" data-tilt-speed="800">
+        <div class="stat-num">100<span style="font-size:2rem; vertical-align:top; font-weight: 600;">%</span></div>
+        <div class="stat-text">Audit-Ready <span>headquartered in Kochi, Kerala & serving all of India</span></div>
+      </div>
+      <div class="stat-card tilt-card" data-tilt data-tilt-max="2" data-tilt-speed="800">
+        <div class="stat-num">24<span style="font-size:2rem; vertical-align:top; font-weight: 600;">/7</span></div>
+        <div class="stat-text">Digital Tracking <span>flawless e-commerce GST matrices</span></div>
+      </div>
+      <div class="stat-card tilt-card" data-tilt data-tilt-max="2" data-tilt-speed="800">
+        <div class="stat-num">0</div>
+        <div class="stat-text">Compliance Delays <span>backed by our proactive tracking calendar</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section class="section why-section" id="why">
+  <div class="section-header g-scroll" style="max-width: 800px; margin-bottom: 3rem;">
+    <span class="section-kicker">Why Maxdor</span>
+    <h2 class="section-title">Not just another<br><i>CA firm</i></h2>
+    <p class="section-desc">A new kind of financial partner — one that actually speaks your language.</p>
+  </div>
+  
+  <div class="why-list g-scroll">
+    <div class="why-item">
+      <div class="why-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+        </svg>
+      </div>
+      <div class="why-text">
+        <h4>Same-Day Filing</h4>
+        <p>Send your documents by morning, we file by evening. Speed is the default, not a premium add-on.</p>
+      </div>
+    </div>
+    <div class="why-item">
+      <div class="why-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+        </svg>
+      </div>
+      <div class="why-text">
+        <h4>WhatsApp-First Support</h4>
+        <p>Your dedicated manager is one message away. No ticketing systems, no support queues. Just fast, human help.</p>
+      </div>
+    </div>
+    <div class="why-item">
+      <div class="why-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.042 21.672L13.684 16.6m0 0l-2.51 2.225.569-9.47 5.227 7.917-3.286-.672zm-7.518-.267A8.25 8.25 0 1120.25 10.5M8.288 14.212A5.25 5.25 0 1117.25 10.5" />
+        </svg>
+      </div>
+      <div class="why-text">
+        <h4>Founder-Friendly Pricing</h4>
+        <p>Transparent flat-fee packages designed for startups and small businesses. You'll never get an unexpected invoice.</p>
+      </div>
+    </div>
+    <div class="why-item">
+      <div class="why-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+        </svg>
+      </div>
+      <div class="why-text">
+        <h4>CA-Verified Everything</h4>
+        <p>Every filing, every return, every report is reviewed and verified by a practicing Chartered Accountant before submission.</p>
+      </div>
+    </div>
+    <div class="why-item">
+      <div class="why-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25zm.75-12h9v9h-9v-9z" />
+        </svg>
+      </div>
+      <div class="why-text">
+        <h4>Digital-Native Operations</h4>
+        <p>Tally, Zoho, automated dashboards — we don't just file paperwork, we set up systems that run without you.</p>
+      </div>
+    </div>
+    <div class="why-item">
+      <div class="why-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z" />
+        </svg>
+      </div>
+      <div class="why-text">
+        <h4>One Team, Every Service</h4>
+        <p>GST, payroll, compliance, advisory — all handled by the same team that knows your business inside out.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="cta-inner g-scroll">
+    <h2>Stop worrying about<br><i>compliance</i></h2>
+    <p>Book a free 15-minute consultation. We'll audit your current setup and show you exactly where you're losing time and money.</p>
+    <a href="https://wa.me/919995161004" class="btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Chat with Maxdor Capital on WhatsApp">Chat on WhatsApp <span>→</span></a>
+    <p style="margin-top: 1.25rem; font-size: 0.95rem; color: var(--text-muted);">WhatsApp us on +91 99951 61004</p>
+  </div>
+</section>
+
+<!-- FAQ / SEO Schema Proof -->
+<section class="section faq-section" id="faq" aria-labelledby="faq-title">
+  <div class="faq-grid g-scroll">
+    <div class="section-header" style="text-align: center; margin: 0 auto 3rem;">
+      <h2 id="faq-title" class="section-title" style="font-size: clamp(2rem, 4vw, 3rem);">Frequently Asked Questions</h2>
+    </div>
+    
+    <details class="faq-item">
+      <summary class="faq-summary">Why do startups choose Maxdor Capital over traditional CA firms?</summary>
+      <div class="faq-content">
+        Traditional CA firms are often fragmented and rely on outdated offline methods. Maxdor Capital provides a unified, digital-native architecture that covers your GST filing, payroll management, and corporate accounting within a single dashboard, built for the speed of modern tech startups.
+      </div>
+    </details>
+    
+    <details class="faq-item">
+      <summary class="faq-summary">Does Maxdor Capital handle multi-state GST for E-commerce in India?</summary>
+      <div class="faq-content">
+        Absolutely. Our Seller Compliance Suite is specifically engineered for Shopify, Amazon, and Flipkart sellers. We handle complex inter-state SGST/IGST mapping, TCS reconciliations, and optimize Input Tax Credits across massive order volumes natively.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">How fast is the online company registration process?</summary>
+      <div class="faq-content">
+        For startups looking to incorporate an Indian Pvt Ltd, our streamlined process usually takes less than 7-10 working days, depending on ROC processing times. We handle DSC, DIN, MOA, AOA, and PAN/TAN generation entirely online.
+      </div>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="ft-grid">
+    <div>
+      <a href="#" class="ft-brand" aria-label="Maxdor Capital Home">
+        <img src="ASSETS/MAXDOR%20CAPITAL.png" alt="Maxdor Capital">
+      </a>
+      <p>Your complete financial partner. From company registration to financial planning — every number, covered.</p>
+    </div>
+    <div>
+      <h4 class="ft-title">Services</h4>
+      <ul class="ft-links">
+        <li><a href="#services">GST & Taxation</a></li>
+        <li><a href="#services">Accounting</a></li>
+        <li><a href="#services">Registration</a></li>
+        <li><a href="#services">Payroll & HR</a></li>
+        <li><a href="#services">Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="ft-title">Solutions</h4>
+      <ul class="ft-links">
+        <li><a href="#solutions">Startup Essentials</a></li>
+        <li><a href="#solutions">Seller Compliance</a></li>
+        <li><a href="#services">Digital Finance</a></li>
+        <li><a href="#services">Investment</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="ft-title">Company</h4>
+      <ul class="ft-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://wa.me/919995161004" target="_blank" rel="noopener noreferrer">+91 99951 61004</a></li>
+        <li><a href="javascript:void(0)" onclick="openModal('privacy')">Privacy Policy</a></li>
+        <li><a href="javascript:void(0)" onclick="openModal('terms')">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2026 Maxdor Capital Services</p>
+    <p>Built by Bytes101 ◆ India</p>
+  </div>
+</footer>
+
+<!-- Modals -->
+<div class="legal-modal" id="terms-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModals()">✕</button>
+    <h2>Terms of Service</h2>
+    <p>Welcome to Maxdor Capital. These terms of service outline the rules and regulations for the use of our website and financial services.</p>
+    <p>By accessing this website, we assume you accept these terms in full. Do not continue to use Maxdor Capital's website if you do not accept all of the terms stated on this page.</p>
+    <p>Our primary operational jurisdiction is Kochi, Kerala. For customized legal compliance details, please engage our legal advisory board post-onboarding.</p>
+  </div>
+</div>
+<div class="legal-modal" id="privacy-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModals()">✕</button>
+    <h2>Privacy Policy</h2>
+    <p>At Maxdor Capital, accessible from maxdorcapital.com, one of our main priorities is the privacy of our visitors and clients.</p>
+    <p>We only retain collected information for as long as necessary to provide you with your requested financial service. What data we store, we'll protect within commercially acceptable means to prevent loss and theft, as well as unauthorized access, disclosure, copying, use or modification.</p>
+  </div>
+</div>
+
+<script>
+// --- SCROLL RESET ---
+if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+window.scrollTo(0, 0);
+
+// --- MODAL LOGIC ---
+function openModal(id) {
+  document.getElementById(id + '-modal').classList.add('active');
+}
+function closeModals() {
+  document.querySelectorAll('.legal-modal').forEach(m => m.classList.remove('active'));
+}
+
+// --- LOADER ---
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('loader').classList.add('done');
+  }, 800);
+});
+
+// --- NAVBAR SCROLL ---
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+});
+
+// --- MOBILE MENU LOGIC ---
+const menuBtn = document.getElementById('mobile-menu-btn');
+const mobileNav = document.getElementById('mobile-nav');
+const mobLinks = document.querySelectorAll('.mob-link');
+
+menuBtn.addEventListener('click', () => {
+  mobileNav.classList.toggle('active');
+  // Swap icon from hamburger to cross when open
+  if (mobileNav.classList.contains('active')) {
+    menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>';
+  } else {
+    menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>';
+  }
+});
+
+mobLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    mobileNav.classList.remove('active');
+    menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>';
+  });
+});
+
+// --- THREE.JS TOPOGRAPHIC FINANCIAL GRAPH (DHAN WHITE & GREEN METALLIC STYLE) ---
+const canvas = document.getElementById('hero-canvas');
+const scene = new THREE.Scene();
+
+// We want a very wide, shallow view
+const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+camera.position.set(0, 5, 20);
+camera.lookAt(0, 0, 0);
+
+const renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+// Create a large Plane grid
+const segmentsX = 60;
+const segmentsY = 30;
+const geometry = new THREE.PlaneGeometry(60, 30, segmentsX, segmentsY);
+
+// We rotate it to lay flat like a floor/terrain
+geometry.rotateX(-Math.PI / 2);
+
+// Save the original positions for the noise function
+const positionAttribute = geometry.attributes.position;
+const vData = [];
+for (let i = 0; i < positionAttribute.count; i++) {
+  vData.push({
+    x: positionAttribute.getX(i),
+    y: positionAttribute.getY(i),
+    z: positionAttribute.getZ(i)
+  });
+}
+
+// Crisp Dhan-Green Wireframe Material
+const material = new THREE.MeshBasicMaterial({ 
+  color: 0x00B386, 
+  wireframe: true, 
+  transparent: true, 
+  opacity: 0.15
+});
+
+const plane = new THREE.Mesh(geometry, material);
+// Shift it down so the wave peak barely touches text
+plane.position.y = -6;
+scene.add(plane);
+
+// Mouse interaction for subtle camera shift
+let mX = 0; let mY = 0;
+let targetMX = 0; let targetMY = 0;
+const halfX = window.innerWidth / 2;
+const halfY = window.innerHeight / 2;
+
+document.addEventListener('mousemove', (e) => {
+  mX = (e.clientX - halfX);
+  mY = (e.clientY - halfY);
+});
+
+const clock = new THREE.Clock();
+
+function animate() {
+  requestAnimationFrame(animate);
+  const t = clock.getElapsedTime();
+
+  // Smooth mouse follow
+  targetMX += (mX - targetMX) * 0.02;
+  targetMY += (mY - targetMY) * 0.02;
+  
+  // Parallax the camera slightly
+  camera.position.x = targetMX * 0.003;
+  camera.lookAt(0, -2, 0);
+
+  // Animate the plane vertices to create an undulating data wave (financial growth metaphor)
+  const positions = plane.geometry.attributes.position;
+  
+  for (let i = 0; i < positions.count; i++) {
+    const v = vData[i];
+    // Create flowing waves using sine math across X and Z
+    const wave1 = Math.sin(v.x * 0.3 + t * 0.8) * 1.5;
+    const wave2 = Math.cos(v.z * 0.2 + t * 0.5) * 1.0;
+    // Combine for a topographic look
+    const newY = wave1 + wave2;
+    positions.setY(i, newY);
+  }
+  positions.needsUpdate = true;
+
+  renderer.render(scene, camera);
+}
+animate();
+
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+// --- GSAP ANIMATIONS ---
+gsap.registerPlugin(ScrollTrigger);
+
+const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+tl.fromTo(".g-reveal", 
+  { y: 30, opacity: 0 }, 
+  { y: 0, opacity: 1, duration: 1.2, stagger: 0.15, delay: 0.8 }
+);
+
+const scrollElements = document.querySelectorAll('.g-scroll');
+scrollElements.forEach((el) => {
+  gsap.fromTo(el,
+    { y: 40, opacity: 0 },
+    {
+      y: 0, opacity: 1, duration: 1.2, ease: "power3.out",
+      scrollTrigger: {
+        trigger: el,
+        start: "top 85%",
+        toggleActions: "play none none none"
+      }
+    }
+  );
+});
+
+gsap.fromTo(".bento-card",
+  { y: 50, opacity: 0, scale: 0.98 },
+  {
+    y: 0, opacity: 1, scale: 1, duration: 1, stagger: 0.1, ease: "power3.out",
+    scrollTrigger: {
+      trigger: ".bento-grid",
+      start: "top 80%"
+    }
+  }
+);
+
+gsap.fromTo(".pack-card",
+  { y: 50, opacity: 0, scale: 0.98 },
+  {
+    y: 0, opacity: 1, scale: 1, duration: 1, stagger: 0.15, ease: "power3.out",
+    scrollTrigger: {
+      trigger: ".pack-container",
+      start: "top 75%"
+    }
+  }
+);
+
+gsap.fromTo(".step-card",
+  { y: 50, opacity: 0 },
+  {
+    y: 0, opacity: 1, duration: 0.8, stagger: 0.15, ease: "back.out(1.2)",
+    scrollTrigger: {
+      trigger: ".process-grid",
+      start: "top 80%"
+    }
+  }
+);
+
+gsap.fromTo(".why-item",
+  { x: -30, opacity: 0 },
+  {
+    x: 0, opacity: 1, duration: 1, stagger: 0.15, ease: "power3.out",
+    scrollTrigger: {
+      trigger: ".why-list",
+      start: "top 75%"
+    }
+  }
+);
+</script>
+</body>
+</html>
